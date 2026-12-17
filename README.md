@@ -2,6 +2,10 @@
 
 An AI-powered biological research assistant designed to make complex scientific literature more accessible to students, researchers, and biotechnology enthusiasts.
 
+## Live Demo
+
+[Launch BioScholar AI](https://bio-scholar-ai.vercel.app/)
+
 ## 📖 About the Project
 
 BioScholar AI bridges the gap between artificial intelligence and biological sciences by helping users understand, summarise, and extract meaningful scientific information from complex biological texts.

@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioScholar AI</title>
+        <link rel="icon" type="image/jpeg" href="logo.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="logo.jpeg" alt="BioScholar AI Logo" class="logo-img">
+            <span>BioScholar AI</span>
+        </div>
+        <span class="tag">AI × Biology</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Decode the science of life.</h1>
+            <p>Your AI-powered biological research assistant.</p>
+        </section>
+
+        <section class="workspace">
+
+            <div class="input-card">
+
+                <h2>Biological Text</h2>
+
+                <p>Enter a scientific paragraph or research excerpt.</p>
+
+                <textarea
+                    id="bioText"
+                    placeholder="Paste your biological text here..."
+                ></textarea>
+                    <div class="action-buttons">
+                     <button id="sampleBtn">Load Sample</button>
+                     <button id="clearBtn">Clear Text</button>
+                    </div>
+
+                <label for="mode">Analysis mode</label>
+
+                <select id="mode">
+                    <option value="simplify">Simplify scientific text</option>
+                    <option value="summarise">Summarise research</option>
+                    <option value="extract">Extract key findings</option>
+                </select>
+
+                <button id="analyseBtn">
+                    Analyse with AI
+                </button>
+
+            </div>
+
+            <div class="output-card">
+
+                <h2>AI Analysis</h2>
+
+                <div id="output" aria-live="polite">
+                    Your analysis will appear here.
+                </div>
+
+                <button id="copyBtn">
+                    Copy result
+                </button>
+
+            </div>
+
+        </section>
+
+        <p class="disclaimer">
+            AI-generated information should be verified
+            against reliable scientific sources.
+        </p>
+
+    </main>
+
+    <footer>
+        BioScholar AI | Artificial Intelligence meets Biology
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

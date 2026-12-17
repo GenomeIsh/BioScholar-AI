@@ -132,11 +132,14 @@ Keep the response organised and easy to read.`
     }
 });
 
-// Start local development server
-app.listen(PORT, "127.0.0.1", () => {
-    console.log("=================================");
-    console.log("BioScholar AI is running!");
-    console.log(`Open http://localhost:${PORT}`);
-    console.log("Rate limiting is enabled.");
-    console.log("=================================");
-});
+// Start server during local development
+if (require.main === module) {
+    app.listen(PORT, "127.0.0.1", () => {
+        console.log("BioScholar AI is running!");
+        console.log(`Open http://localhost:${PORT}`);
+        console.log("Rate limiting is enabled.");
+    });
+}
+
+// Export Express application
+module.exports = app;
